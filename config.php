@@ -1,7 +1,7 @@
 <?php
 /////// Update your database login details here /////
 $dbhost_name = "localhost"; // Your host name 
-$database = "stpauls";       // Your database name
+$database = "newschool";       // Your database name
 $username = "root";            // Your login userid 
 $password = "";            // Your password 
 //////// End of database details of your server //////

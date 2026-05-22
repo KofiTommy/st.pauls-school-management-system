@@ -1,6 +1,6 @@
 <?php
 $_Localhost="localhost";
-$_Database="stpauls";
+$_Database="newschool";
 $_User="root";
 $_Password="";
 mysqli_report(MYSQLI_REPORT_OFF);
